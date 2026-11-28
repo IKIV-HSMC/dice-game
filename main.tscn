@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://bjh54eivjy56t"]
+
+[ext_resource type="Script" uid="uid://ssg4o377iy3o" path="res://control.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://bru55s7laoyrm" path="res://image-removebg-preview.png" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=1949073026]
+script = ExtResource("1_0xm2m")
+
+[node name="roll" type="Button" parent="." unique_id=535766872]
+offset_left = 189.0
+offset_top = 223.0
+offset_right = 226.0
+offset_bottom = 254.0
+text = "Roll"
+
+[node name="Score" type="Label" parent="." unique_id=1428157574]
+offset_left = 391.0
+offset_top = 133.0
+offset_right = 431.0
+offset_bottom = 165.0
+
+[node name="RollTime" type="Timer" parent="." unique_id=768884378]
+wait_time = 0.019
+
+[node name="Dices" type="Node2D" parent="." unique_id=519047779]
+
+[node name="Dice" type="Sprite2D" parent="Dices" unique_id=2115790265]
+position = Vector2(126, 90)
+texture = ExtResource("1_ig7tw")
+hframes = 6
+
+[node name="Dice2" type="Sprite2D" parent="Dices" unique_id=981609499]
+position = Vector2(209, 89)
+texture = ExtResource("1_ig7tw")
+hframes = 6
+
+[node name="Dice3" type="Sprite2D" parent="Dices" unique_id=1364232829]
+position = Vector2(291, 90)
+texture = ExtResource("1_ig7tw")
+hframes = 6
+
+[node name="Dice4" type="Sprite2D" parent="Dices" unique_id=158756771]
+position = Vector2(126, 158)
+texture = ExtResource("1_ig7tw")
+hframes = 6
+
+[node name="Dice5" type="Sprite2D" parent="Dices" unique_id=1442261317]
+position = Vector2(211, 155)
+texture = ExtResource("1_ig7tw")
+hframes = 6
+
+[node name="Dice6" type="Sprite2D" parent="Dices" unique_id=786566217]
+position = Vector2(291, 155)
+texture = ExtResource("1_ig7tw")
+hframes = 6
+
+[node name="Chips" type="Label" parent="." unique_id=299148564]
+offset_left = 371.0
+offset_top = 90.0
+offset_right = 411.0
+offset_bottom = 113.0
+
+[node name="Mult" type="Label" parent="." unique_id=365755475]
+offset_left = 440.0
+offset_top = 88.0
+offset_right = 480.0
+offset_bottom = 111.0
